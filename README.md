@@ -80,3 +80,21 @@ git push
 3. En 1–2 minutos la página en línea ya muestra lo nuevo.
 
 Si editas directamente en GitHub, basta con hacer clic en "Commit changes".
+
+## Importante: el número de versión
+
+En `index.html` los archivos se cargan así:
+
+```html
+<link rel="stylesheet" href="css/style.css?v=2" />
+<script src="js/data.js?v=2"></script>
+<script src="js/app.js?v=2"></script>
+```
+
+Ese `?v=2` obliga a los navegadores a descargar la versión nueva en lugar de usar
+la que tienen guardada en memoria (caché). Sin él, un celular que ya visitó la
+página puede seguir mostrando la versión vieja durante días.
+
+**Cada vez que cambies `style.css`, `data.js` o `app.js`, sube el número en los
+tres lugares** (`?v=3`, luego `?v=4`, y así). Es un cambio de un segundo que
+evita que tus compañeros vean contenido desactualizado.
