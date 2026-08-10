@@ -166,7 +166,7 @@ const SEMESTRES = [
           { sigla: "CSO718",   nombre: "Sociología Urbana",               enlace: "https://chat.whatsapp.com/B90R1PsOsAa6dtuxeCGAC2?s=sw&p=a&mlu=0" },
           { sigla: "CSO719",   nombre: "Sociología Política",             enlace: "https://chat.whatsapp.com/FJMQ3x0oM3wDuprOtj8nmQ?s=sw&p=a&ilr=1" },
           { sigla: "IFS701",   nombre: "Informática Social",              enlace: "https://chat.whatsapp.com/Ls9Umwc7dcJEBebxC6TYrZ?s=sw&p=a&mlu=0" },
-          { sigla: "CSO720",   nombre: "Pensamiento Social Boliviano",    enlace: "https://chat.whatsapp.com/EwaHweIVXLZ7zVYdcYjWU6?s=sw&p=a&ilr=1" }
+          { sigla: "CSO720",   nombre: "Pensamiento Social Boliviano",    enlace: "https://chat.whatsapp.com/BtBO4oKxsbe5iqgPR5sw2v?s=cl&p=a&mlu=4" }
         ]
       }
     ]
