@@ -141,7 +141,7 @@ const SEMESTRES = [
         titulo: "Grupo AS",
         grupo: "AS",
         materias: [
-          { sigla: "TPS601",   nombre: "Taller de Desarrollo Institucional",              enlace: "https://chat.whatsapp.com/CS4MCbhjeen6w6vZ9MUec0?s=sw&p=a&mlu=0" },
+          { sigla: "TPS601",   nombre: "Taller de Desarrollo Institucional",              enlace: "https://chat.whatsapp.com/Gk3lyOVJlNADTjGqyoNu5p?s=sw&p=a&mlu=0" },
           { sigla: "TPS603",   nombre: "Taller de Gerencia en Proyectos Soc.",            enlace: "https://chat.whatsapp.com/HHjaJzMyYVS6gfij5HtLG9?s=sw&p=a&mlu=0" },
           { sigla: "TPS602",   nombre: "Taller de Planificación de Políticas Públicas",   enlace: "https://chat.whatsapp.com/Kg0YTDSYR4e5aG5MKAQqoc?s=sw&p=a&mlu=0" },
           { sigla: "TPS604",   nombre: "Taller de Gestión Social",                        enlace: "https://chat.whatsapp.com/JlQI25VfTc8G0tmfpYVYn4?s=sw&p=a&mlu=0" },
