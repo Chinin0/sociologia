@@ -49,7 +49,7 @@ const SEMESTRES = [
         materias: [
           { sigla: "CSO101",   nombre: "Introducción a las ciencias sociales",         enlace: "https://chat.whatsapp.com/Huaqx9HJTPk7zucmd2BYph?s=sw&p=a&mlu=0" },
           { sigla: "FIL101",   nombre: "Recu. Filosofía para las ciencias sociales",   enlace: "https://chat.whatsapp.com/FZPoWrLcDPMFcuGpD4VHoF?s=sw&p=a&mlu=0" },
-          { sigla: "INV101",   nombre: "Recurso de trabajo academico cientifico",      enlace: "https://chat.whatsapp.com/IoKJBJCkRxlHmgr2iXsRIk?s=sw&p=a&mlu=0" },
+          { sigla: "INV101",   nombre: "Recurso de trabajo academico cientifico",      enlace: "https://chat.whatsapp.com/IlGgAKAoYrx6UR9dmAUJjl?s=sw&p=a&mlu=0" },
           { sigla: "HIS101",   nombre: "Historia Social Universal y Americana",        enlace: "https://chat.whatsapp.com/G6pW4fbXMHSJL03ewHztAd?s=sw&p=a&mlu=0" },
           { sigla: "ANT101",   nombre: "Antropología socio cultural",                  enlace: "https://chat.whatsapp.com/Gxefob5lXOGGGp5o5TwKeq?s=sw&p=a&mlu=0" },
           { sigla: "ECO101",   nombre: "Introduccion a la economia",                   enlace: "https://chat.whatsapp.com/LOxN1hOl5f6CeyWPlO0slg?s=sw&p=a&mlu=0" }
@@ -106,7 +106,7 @@ const SEMESTRES = [
           { sigla: "CSO405",   nombre: "Teoría Sociológica II",               enlace: "https://chat.whatsapp.com/JlZUZ1glnRs4YonTc30lXQ?s=sw&p=a&mlu=0" },
           { sigla: "PSO401",   nombre: "Gerencia de Proyecto Social I",       enlace: "https://chat.whatsapp.com/JYPPxFkRm5M9rzuQjC5vLv?s=sw&p=a&mlu=0" },
           { sigla: "GSO401",   nombre: "Gestión Social I",                    enlace: "https://chat.whatsapp.com/KHItzrRiCdGKEVyZktHSxg?s=sw&p=a&mlu=0" },
-          { sigla: "INV404",   nombre: "Métodos y Tec. de Inv. Social III",   enlace: "https://chat.whatsapp.com/IbpPbDnPI6yJisZgVT4Btr?s=sw&p=a&mlu=0" },
+          { sigla: "INV404",   nombre: "Métodos y Tec. de Inv. Social III",   enlace: "https://chat.whatsapp.com/IAPlkK9cuMN4D5mZJ74aA3?s=sw&p=a&mlu=0" },
           { sigla: "CSO406",   nombre: "Sociología Rural",                    enlace: "https://chat.whatsapp.com/LwUL0a0Wn79IcRRJsUxdK9?s=sw&p=a&mlu=0" },
           { sigla: "CSO407",   nombre: "Epistemología de las Cs. Sociales",   enlace: "https://chat.whatsapp.com/BdfgxIFTG6HJmnSeWAOiGw?s=sw&p=a&mlu=0" },
           { sigla: "CSO408",   nombre: "Realidad Nacional Regional",          enlace: "https://chat.whatsapp.com/GtgLzls89YlEbz0YDl4TLZ?s=sw&p=a&mlu=0" }
