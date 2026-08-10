@@ -144,7 +144,7 @@ const SEMESTRES = [
           { sigla: "TPS601",   nombre: "Taller de Desarrollo Institucional",              enlace: "https://chat.whatsapp.com/Gk3lyOVJlNADTjGqyoNu5p?s=sw&p=a&mlu=0" },
           { sigla: "TPS603",   nombre: "Taller de Gerencia en Proyectos Soc.",            enlace: "https://chat.whatsapp.com/HHjaJzMyYVS6gfij5HtLG9?s=sw&p=a&mlu=0" },
           { sigla: "TPS602",   nombre: "Taller de Planificación de Políticas Públicas",   enlace: "https://chat.whatsapp.com/Kg0YTDSYR4e5aG5MKAQqoc?s=sw&p=a&mlu=0" },
-          { sigla: "TPS604",   nombre: "Taller de Gestión Social",                        enlace: "https://chat.whatsapp.com/JlQI25VfTc8G0tmfpYVYn4?s=sw&p=a&mlu=0" },
+          { sigla: "TPS604",   nombre: "Taller de Gestión Social",                        enlace: "https://chat.whatsapp.com/CLQmXrFLQQVHPTC9BJHdth?s=sw&p=a&mlu=0" },
           { sigla: "CSO613",   nombre: "Teoría Sociológica IV",                           enlace: "https://chat.whatsapp.com/C5CfZHl0316Glqz6Ok1Ic5?s=sw&p=a&mlu=0" },
           { sigla: "CSO614",   nombre: "Cibersociología",                                 enlace: "https://chat.whatsapp.com/Ledfi3FSG7r97tEo7AMQkj?s=sw&p=a&mlu=0" },
           { sigla: "SAI401",   nombre: "Actores Sociales, Poder y Ciudadanía",            enlace: "https://chat.whatsapp.com/L0YGmkbrp6MGhtRhvT0xJl?s=sw&p=a&mlu=0" }
