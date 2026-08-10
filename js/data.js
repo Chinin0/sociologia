@@ -162,7 +162,7 @@ const SEMESTRES = [
         materias: [
           { sigla: "CSO715",   nombre: "Sociología del Género",           enlace: "https://chat.whatsapp.com/KmHZMNsElHhC3T1zljI7RE?s=sw&p=a&mlu=0" },
           { sigla: "CSO716",   nombre: "Sociología del Medio Ambiente",   enlace: "https://chat.whatsapp.com/E6ofrjt1wiLGZTOoEw3PzY?s=sw&p=a&mlu=0" },
-          { sigla: "CSO717",   nombre: "Sociología de Conflicto",         enlace: "https://chat.whatsapp.com/CX69APADH292ocitQUetAN?s=sw&p=a&mlu=0" },
+          { sigla: "CSO717",   nombre: "Sociología de Conflicto",         enlace: "https://chat.whatsapp.com/I8MzdRZobfDJWc8uYj7Zds?s=cl&p=a&mlu=4" },
           { sigla: "CSO718",   nombre: "Sociología Urbana",               enlace: "https://chat.whatsapp.com/B90R1PsOsAa6dtuxeCGAC2?s=sw&p=a&mlu=0" },
           { sigla: "CSO719",   nombre: "Sociología Política",             enlace: "https://chat.whatsapp.com/FJMQ3x0oM3wDuprOtj8nmQ?s=sw&p=a&ilr=1" },
           { sigla: "IFS701",   nombre: "Informática Social",              enlace: "https://chat.whatsapp.com/Ls9Umwc7dcJEBebxC6TYrZ?s=sw&p=a&mlu=0" },
