@@ -147,7 +147,7 @@ const SEMESTRES = [
           { sigla: "TPS604",   nombre: "Taller de Gestión Social",                        enlace: "https://chat.whatsapp.com/CLQmXrFLQQVHPTC9BJHdth?s=sw&p=a&mlu=0" },
           { sigla: "CSO613",   nombre: "Teoría Sociológica IV",                           enlace: "https://chat.whatsapp.com/C5CfZHl0316Glqz6Ok1Ic5?s=sw&p=a&mlu=0" },
           { sigla: "CSO614",   nombre: "Cibersociología",                                 enlace: "https://chat.whatsapp.com/Ledfi3FSG7r97tEo7AMQkj?s=sw&p=a&mlu=0" },
-          { sigla: "SAI401",   nombre: "Actores Sociales, Poder y Ciudadanía",            enlace: "https://chat.whatsapp.com/L0YGmkbrp6MGhtRhvT0xJl?s=sw&p=a&mlu=0" }
+          { sigla: "SAI401",   nombre: "Actores Sociales, Poder y Ciudadanía",            enlace: "https://chat.whatsapp.com/ETWqeXK2m1JF9NqGiVAwR5?s=sw&p=a&ilr=1" }
         ]
       }
     ]
@@ -164,9 +164,9 @@ const SEMESTRES = [
           { sigla: "CSO716",   nombre: "Sociología del Medio Ambiente",   enlace: "https://chat.whatsapp.com/E6ofrjt1wiLGZTOoEw3PzY?s=sw&p=a&mlu=0" },
           { sigla: "CSO717",   nombre: "Sociología de Conflicto",         enlace: "https://chat.whatsapp.com/CX69APADH292ocitQUetAN?s=sw&p=a&mlu=0" },
           { sigla: "CSO718",   nombre: "Sociología Urbana",               enlace: "https://chat.whatsapp.com/B90R1PsOsAa6dtuxeCGAC2?s=sw&p=a&mlu=0" },
-          { sigla: "CSO719",   nombre: "Sociología Política",             enlace: "https://chat.whatsapp.com/E4HRidWiPPvGuY8Qh28Wfe?s=sw&p=a&mlu=0" },
+          { sigla: "CSO719",   nombre: "Sociología Política",             enlace: "https://chat.whatsapp.com/FJMQ3x0oM3wDuprOtj8nmQ?s=sw&p=a&ilr=1" },
           { sigla: "IFS701",   nombre: "Informática Social",              enlace: "https://chat.whatsapp.com/Ls9Umwc7dcJEBebxC6TYrZ?s=sw&p=a&mlu=0" },
-          { sigla: "CSO720",   nombre: "Pensamiento Social Boliviano",    enlace: "https://chat.whatsapp.com/Kia8ehd9jEB3e4mfAID2Xv?s=sw&p=a&mlu=0" }
+          { sigla: "CSO720",   nombre: "Pensamiento Social Boliviano",    enlace: "https://chat.whatsapp.com/EwaHweIVXLZ7zVYdcYjWU6?s=sw&p=a&ilr=1" }
         ]
       }
     ]
